@@ -1,7 +1,7 @@
 > **_A young buck trying to make it to the big leagues._** <br>
 
 ## STATS
-- 3rd year CS student @ UOFT
+- 4th year CS student @ UOFT
 - Full stack development at startups [SingleKey](https://singlekey.ca/) and [Savi Finance](https://financesavi.com/)
 - Architecture enthusiast
 - Currently working on agentic infrastructure for production systems
